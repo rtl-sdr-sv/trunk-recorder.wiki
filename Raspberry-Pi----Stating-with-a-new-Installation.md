@@ -6,7 +6,7 @@
 ### Change default user
 Taken from: [ModMyPi | How to Change the Default Account Username and Password](https://www.modmypi.com/blog/how-to-change-the-default-account-username-and-password)
 
-In order to change the username 'pi' we will have to login as the root user, since it's not possible to rename an account while your logged into it. To log in as root user first we have to enable it, to do so type the following command while still logged in as the default pi user:
+In order to change the username 'pi' we will have to login as the root user, since it is not possible to rename an account while your logged into it. To log in as root user first we have to enable it, to do so type the following command while still logged in as the default pi user:
 
 `sudo passwd root`
 
